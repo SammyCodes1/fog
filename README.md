@@ -40,7 +40,7 @@ Fog is deployed at [`0x65c98466e42D729a75Ae584e1e2c29E0396AA886`](https://sepoli
 
 Deploy transaction: [`0x0e1c4bb1869ca6032fb0bec230f3582d499627809407041afc1d941255b980b4`](https://sepolia.etherscan.io/tx/0x0e1c4bb1869ca6032fb0bec230f3582d499627809407041afc1d941255b980b4).
 
-The house float is 300 cUSDT, seeded from mock USDT. The app at `web/` points at this address.
+The house float is 300 cUSDT, seeded from mock USDT. The app is live at [fog-topaz.vercel.app](https://fog-topaz.vercel.app) and points at this address.
 
 ## Deploy and seed
 
